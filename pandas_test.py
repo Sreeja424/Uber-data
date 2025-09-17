@@ -1,7 +1,6 @@
 import pandas as pd
 
 
-df = pd.read_excel(r"C:\Users\sreeja\OneDrive\Desktop\Sreeja Project\ncr_ride_bookings.csv")
 
     # 1. Remove duplicate rows
 before_rows = df.shape[0]

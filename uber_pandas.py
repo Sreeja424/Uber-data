@@ -1,4 +1,0 @@
-print ('welocme')
-
-print ('project')
-
